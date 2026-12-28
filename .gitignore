@@ -1,0 +1,7 @@
+*.wav
+*.mp3
+*.m4a
+.venv/
+venv/
+__pycache__/
+outputs/
